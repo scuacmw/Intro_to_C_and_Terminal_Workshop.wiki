@@ -1,10 +1,10 @@
-1. **Change directory**
-\nCommand: > cd
-\nWhat it does: Changes the directory of the command line path.
-\nExample: > cd "path/to/directory/"
+1. **Change directory**<br/>
+Command: > cd<br/>
+What it does: Changes the directory of the command line path.<br/>
+Example: > cd "path/to/directory/"<br/><br/>
 
-2. **List directory**
-Command: > ls
+2. **List directory**<br/>
+Command: > ls<br/>
 What it does: Lists the contents of a directory.
 Example: > ls "path/to/directory/"
 
