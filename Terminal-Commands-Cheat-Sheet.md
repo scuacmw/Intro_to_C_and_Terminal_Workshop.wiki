@@ -1,7 +1,7 @@
 1. **Change directory**
-Command: > cd
-What it does: Changes the directory of the command line path.
-Example: > cd "path/to/directory/"
+\nCommand: > cd
+\nWhat it does: Changes the directory of the command line path.
+\nExample: > cd "path/to/directory/"
 
 2. **List directory**
 Command: > ls
