@@ -50,6 +50,5 @@ To access a member, you would do:
 INFO inf; 
 inf.number = 1; 
 ```
-<br/> 
-**Helpful site for structs and unions**<br/> 
-https://www.geeksforgeeks.org/difference-structure-union-c/
+**Helpful site for structs and unions** <br/> 
+[https://www.geeksforgeeks.org/difference-structure-union-c/](https://www.geeksforgeeks.org/difference-structure-union-c/)
